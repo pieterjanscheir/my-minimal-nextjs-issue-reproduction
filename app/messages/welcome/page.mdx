@@ -1,0 +1,25 @@
+export const metadata = {
+  title: 'Welcome',
+  description: 'Welcome to the issue explaining the bug.',
+};
+
+import Link from 'next/link';
+
+<main>
+  <header>
+    <h1>Welcome</h1>
+    <p>Welcome to the issue explaining the bug.</p>
+  </header>
+
+  <section>
+    <h2>Back to home</h2>
+    <p>
+      Go back to the{' '}
+      <Link href="/">
+        <strong>homepage</strong>
+      </Link>
+      .
+    </p>
+  </section>
+</main>
+
