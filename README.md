@@ -4,6 +4,8 @@ This repository is a **minimal reproduction** for a webpack cache warning that a
 
 The goal of this repo is to provide a clean, focused example that can be used when filing or debugging a Next.js issue.
 
+**Status:** filed as [vercel/next.js#89753](https://github.com/vercel/next.js/issues/89753). It was closed on 3 September 2026 because a maintainer could not reproduce the warning with this repository, on Next.js 16.1.6 or on newer releases. A related pull request, [#90026](https://github.com/vercel/next.js/pull/90026), was still open on 25 December 2026. This repository is no longer maintained.
+
 ---
 
 ## Reproduction repository
@@ -40,7 +42,7 @@ No custom webpack configuration has been added beyond what is required to enable
    ```bash
    pnpm build
    # or
-   pnpm next build --webpack
+   pnpm exec next build --webpack
    ```
 
 3. Observe the build output. The build **succeeds**, but webpack prints the following warning:
